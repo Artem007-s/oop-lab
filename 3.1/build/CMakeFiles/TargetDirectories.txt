@@ -1,0 +1,5 @@
+/Users/artem/CLionProjects/untitled8/3.1/build/CMakeFiles/server.dir
+/Users/artem/CLionProjects/untitled8/3.1/build/CMakeFiles/tests.dir
+/Users/artem/CLionProjects/untitled8/3.1/build/CMakeFiles/run_tests.dir
+/Users/artem/CLionProjects/untitled8/3.1/build/CMakeFiles/edit_cache.dir
+/Users/artem/CLionProjects/untitled8/3.1/build/CMakeFiles/rebuild_cache.dir
